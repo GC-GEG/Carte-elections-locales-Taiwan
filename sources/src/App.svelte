@@ -118,7 +118,7 @@
     <p class="chapo">{T.chapo}</p>
   </header>
 
-  <ul class="cle" aria-label="Clé de lecture">
+  <ul class="cle" aria-label={T.cleAria}>
     {#each ['kmt', 'pdp', 'tpp', 'ind'] as p}
       <li><svg width="18" height="14" viewBox="0 0 18 14" aria-hidden="true"><rect x="1.5" y="1.5" width="15" height="11" rx="2" fill={COUL[p]} /></svg>{T.cle[p]}</li>
     {/each}
